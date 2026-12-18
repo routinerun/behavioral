@@ -1,5 +1,5 @@
 # The words of one question. The example answer is told by Mira, a backend engineer we made up; any likeness is chance.
-title = "Случай, когда ты провалился"
+title = "Когда не получилось"
 tr = "Расскажи о случае, когда у тебя не получилось. Что пошло не так и какой из этого вывод?"
 ask = "Признаёшь ли ты свои ошибки, понимаешь ли их причину и меняешь ли что-то, чтобы они не повторились?"
 number = "12"

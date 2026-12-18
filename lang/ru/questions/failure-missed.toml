@@ -1,5 +1,5 @@
 # The words of one question. The example answer is told by Mira, a backend engineer we made up; any likeness is chance.
-title = "Обещание, которое ты не сдержал"
+title = "Несдержанное обещание"
 tr = "Расскажи о случае, когда сорвался срок из твоего собственного обещания. Что было дальше?"
 ask = "Предупреждаешь ли ты рано, что не успеешь, признаёшь ли это без оправданий и меняешь ли то, как планируешь?"
 number = "2 дня"
