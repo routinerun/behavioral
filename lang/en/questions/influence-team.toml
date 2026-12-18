@@ -1,0 +1,31 @@
+# The words of one question. The example answer is told by Mira, a backend engineer we made up; any likeness is chance.
+title = "Another team had to change its plans"
+ask = "Can you move people you do not manage, with their interest, data and trust rather than pressure?"
+number = "400 ms"
+
+[star]
+s = "Our checkout was slow because of the pricing service, which another team owned, and their plan for the quarter was full."
+t = "I needed them to add a cache, and I had no say in their roadmap."
+a = "I measured how much of their traffic came from our repeated calls, showed that a cache would cut their own load too, and offered to write the first version myself under their review."
+r = "They took it into the next sprint, checkout got 400 ms faster, and their load fell by a third."
+l = "I start from what the other team gains, not from what I need."
+
+[weak]
+text = "I escalated to their director, and they had to do it."
+why = "Escalation is authority, not influence: it is exactly what the question asks you to do without."
+
+[[follow]]
+q = "What did they object to?"
+why = "whether you heard them"
+
+[[follow]]
+q = "What if they had said no?"
+why = "your next move without authority"
+
+[[follow]]
+q = "Who got the credit?"
+why = "how you share success"
+
+[[follow]]
+q = "How do you work with that team now?"
+why = "whether trust grew"

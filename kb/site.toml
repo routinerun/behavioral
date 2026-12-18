@@ -1,0 +1,9 @@
+# Where the page lives, and the sync server: github.com/routinerun/learn-sync. One sync code serves every section.
+url = "https://learn.routinerun.com/behavioral"
+sync = "https://sync.routinerun.com"
+key = "behavioral"
+# What the sync server keeps and how to delete it: one page for every section, the server is the same.
+privacy = "https://learn.routinerun.com/algorithms/privacy/"
+# The reader's stories are kept in the browser and go to the sync server only sealed (core/web/vault.js).
+vault = true
+seconds = 120                       # to tell one story aloud

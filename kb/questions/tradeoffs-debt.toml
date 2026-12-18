@@ -1,0 +1,5 @@
+# Facts of one question, no words. Its words: lang/<language>/questions/tradeoffs-debt.toml.
+# text = the question as asked, in English; {c:words} give the competency away, {x:words} look like another one.
+comp = "tradeoffs"
+flag = "dogma"
+text = "Tell me about a time you had to {c:choose between} {x:paying down tech debt} and {x:shipping a feature}. {c:What did you pick, and why}?"

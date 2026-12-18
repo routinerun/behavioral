@@ -1,0 +1,5 @@
+# Facts of one question, no words. Its words: lang/<language>/questions/growth-feedback.toml.
+# text = the question as asked, in English; {c:words} give the competency away, {x:words} look like another one.
+comp = "growth"
+flag = "fake"
+text = "Tell me about the {c:hardest feedback} you have received. {c:What did you change} after it?"

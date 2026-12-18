@@ -1,0 +1,65 @@
+# The competencies behind the questions, no words: lang/<language>/comps.toml says them.
+# amazon = the closest Amazon Leadership Principles, by their published names (atoz.amazon, 16 of them in 2026).
+# meta, google = the signals that public prep guides name for these companies; neither company publishes its rubric.
+#   meta: conflict, ambiguity, results, growth     google: ambiguity, action, collaboration, humility
+order = ["ownership", "results", "conflict", "influence", "ambiguity", "failure", "growth", "customer", "standards", "simplify", "people", "tradeoffs"]
+
+[ownership]
+amazon = ["Ownership"]
+meta = ["results"]
+google = ["action"]
+
+[results]
+amazon = ["Deliver Results", "Bias for Action"]
+meta = ["results"]
+google = ["action"]
+
+[conflict]
+amazon = ["Have Backbone; Disagree and Commit", "Earn Trust"]
+meta = ["conflict"]
+google = ["collaboration"]
+
+[influence]
+amazon = ["Earn Trust"]
+meta = ["conflict"]
+google = ["collaboration"]
+
+[ambiguity]
+amazon = ["Bias for Action", "Are Right, A Lot"]
+meta = ["ambiguity"]
+google = ["ambiguity"]
+
+[failure]
+amazon = ["Learn and Be Curious", "Ownership"]
+meta = ["growth"]
+google = ["humility"]
+
+[growth]
+amazon = ["Learn and Be Curious"]
+meta = ["growth"]
+google = ["humility"]
+
+[customer]
+amazon = ["Customer Obsession"]
+meta = ["results"]
+google = []
+
+[standards]
+amazon = ["Insist on the Highest Standards", "Dive Deep"]
+meta = ["results"]
+google = []
+
+[simplify]
+amazon = ["Invent and Simplify", "Frugality", "Think Big"]
+meta = []
+google = ["action"]
+
+[people]
+amazon = ["Hire and Develop the Best", "Strive to be Earth's Best Employer"]
+meta = []
+google = ["collaboration"]
+
+[tradeoffs]
+amazon = ["Are Right, A Lot", "Success and Scale Bring Broad Responsibility"]
+meta = ["ambiguity"]
+google = ["ambiguity"]

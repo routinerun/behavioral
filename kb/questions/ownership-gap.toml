@@ -1,0 +1,5 @@
+# Facts of one question, no words. Its words: lang/<language>/questions/ownership-gap.toml.
+# text = the question as asked, in English; {c:words} give the competency away, {x:words} look like another one.
+comp = "ownership"
+flag = "we"
+text = "Tell me about a time you {c:noticed a problem that no one owned} and {c:took it on yourself}, even though it was {c:outside your role}."

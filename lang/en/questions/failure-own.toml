@@ -1,0 +1,31 @@
+# The words of one question. The example answer is told by Mira, a backend engineer we made up; any likeness is chance.
+title = "A time you failed"
+ask = "Do you own your mistakes, know what caused them and change something so they do not happen again?"
+number = "12"
+
+[star]
+s = "On a Friday I shipped a database migration that locked the orders table for 12 minutes."
+t = "It was my change, so stopping the damage and explaining it were on me."
+a = "I rolled it back, wrote the incident report that evening without blaming the reviewer, and added a check to our pipeline that rejects locking migrations on large tables."
+r = "About 1,400 orders were delayed, and in the year since then the check has caught 5 migrations like mine."
+l = "I now test migrations on a copy of production size, and risky changes do not go out before a weekend."
+
+[weak]
+text = "Honestly, it happened mostly because the reviewer did not catch it."
+why = "Blame moves the failure away from you, and the question is about what you own."
+
+[[follow]]
+q = "What would you do differently?"
+why = "whether you learned"
+
+[[follow]]
+q = "How did you tell your manager?"
+why = "honesty under pressure"
+
+[[follow]]
+q = "How do you know the check works?"
+why = "whether the fix is real"
+
+[[follow]]
+q = "What did it cost the business?"
+why = "whether you see the impact"

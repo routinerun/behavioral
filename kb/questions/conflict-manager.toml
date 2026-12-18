@@ -1,0 +1,5 @@
+# Facts of one question, no words. Its words: lang/<language>/questions/conflict-manager.toml.
+# text = the question as asked, in English; {c:words} give the competency away, {x:words} look like another one.
+comp = "conflict"
+flag = "sulk"
+text = "Tell me about a time you {x:disagreed with your manager}, {c:lost the argument}, and {c:still had to make it work}."

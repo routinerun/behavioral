@@ -1,0 +1,31 @@
+# The words of one question. The example answer is told by Mira, a backend engineer we made up; any likeness is chance.
+title = "Changing your manager's mind with data"
+ask = "Can you change a decision above you with evidence and respect, keeping it about the problem and not about winning?"
+number = "45%"
+
+[star]
+s = "My manager planned to hire two more support people because tickets kept growing."
+t = "I suspected most tickets came from one bug in the address form, and I wanted him to see it before hiring started."
+a = "I tagged 300 recent tickets, found that 45% were about addresses, and showed him the numbers with a plan to fix the form in two sprints."
+r = "He put one of the two openings on hold, we fixed the form, and tickets fell by 40% the next month."
+l = "A decision moves faster with a sample of real data than with a strong opinion."
+
+[weak]
+text = "I kept bringing it up in every meeting until he gave in."
+why = "Pressure, not evidence: it wins once and costs trust."
+
+[[follow]]
+q = "What if the data had shown you were wrong?"
+why = "whether you follow the data"
+
+[[follow]]
+q = "How did you present it?"
+why = "how you communicate up"
+
+[[follow]]
+q = "What did he push back on?"
+why = "whether you heard him"
+
+[[follow]]
+q = "Did you hire later anyway?"
+why = "the whole outcome"

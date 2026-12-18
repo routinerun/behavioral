@@ -1,0 +1,31 @@
+# The words of one question. The example answer is told by Mira, a backend engineer we made up; any likeness is chance.
+title = "Disagreeing on a technical approach"
+ask = "Can you disagree openly, hear the other side out and settle it on facts, while keeping the relationship?"
+number = "3x"
+
+[star]
+s = "A teammate and I disagreed on how to store user settings: he wanted a new table, I wanted a JSON field in the existing one."
+t = "We had to choose within a week, and the argument had started to slow the whole team down."
+a = "I wrote both options on one page with what each would cost, asked him to correct his side, and we agreed to test both on our slowest query."
+r = "His table was 3x faster on that query, so we took it, and the page became our template for design disagreements."
+l = "Writing the other person's case down fairly cools an argument faster than any meeting."
+
+[weak]
+text = "In the end my teammate realized he was wrong."
+why = "The other side becomes the villain, and the argument is settled by who was right, not by facts."
+
+[[follow]]
+q = "Who made the final call?"
+why = "how decisions get made"
+
+[[follow]]
+q = "What if the test had come out even?"
+why = "what you do without a clear winner"
+
+[[follow]]
+q = "How do you two work together now?"
+why = "whether the relationship survived"
+
+[[follow]]
+q = "What did you learn from his side?"
+why = "whether you really listened"

@@ -1,0 +1,3 @@
+# The kinds of weak sentences that sink an answer. Every question's example has one (kb/questions/*.toml, flag).
+# Words: lang/<language>/page.toml [flag.<id>].
+order = ["we", "blame", "villain", "heroics", "fake", "passive", "pressure", "surface", "dogma", "sulk"]

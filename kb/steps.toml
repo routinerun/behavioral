@@ -1,0 +1,48 @@
+# The ten steps every question goes through, in this order. Words: lang/*/page.toml [step.<id>].
+# shared = what the step shares with other questions:
+#   comp     the competency                        (c-<id>, kb/comps.toml)
+#   strong   what makes an answer about it strong  (strong-<id>)
+#   level    how the same story grows with the level (level-<id>)
+#   how      how to do this step in any question   (how-<step>)
+# own = the question has an address of its own here: <question>-<step>.
+order = ["ask", "markers", "comp", "story", "star", "strong", "flags", "level", "follow", "aloud"]
+
+[ask]
+shared = []
+own = true
+
+[markers]
+shared = []
+own = true
+
+[comp]
+shared = ["comp"]
+own = false
+
+[story]
+shared = []
+own = true
+
+[star]
+shared = ["how"]
+own = true
+
+[strong]
+shared = ["strong"]
+own = false
+
+[flags]
+shared = ["how"]
+own = true
+
+[level]
+shared = ["level"]
+own = false
+
+[follow]
+shared = []
+own = true
+
+[aloud]
+shared = []
+own = true

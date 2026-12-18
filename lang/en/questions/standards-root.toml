@@ -1,0 +1,31 @@
+# The words of one question. The example answer is told by Mira, a backend engineer we made up; any likeness is chance.
+title = "Digging to the root cause"
+ask = "Do you stop at the symptom, or dig until you know why and fix the cause?"
+number = "500"
+
+[star]
+s = "One test in our pipeline failed about once in 50 runs, and people just restarted it."
+t = "I was on duty for the pipeline that week, and restarting felt like hiding a bug."
+a = "I ran the test 500 times in a loop, logged the timings, and found that two tests shared one temporary folder and sometimes deleted each other's files."
+r = "I gave each test its own folder, random failures went from 2% to zero, and the team got back about 3 hours a week of restarts."
+l = "A random failure is a real bug that nobody has found yet."
+
+[weak]
+text = "I added a retry, and the problem went away."
+why = "A retry hides the symptom: the question is about finding the cause."
+
+[[follow]]
+q = "How did you know when to stop digging?"
+why = "judgment about time"
+
+[[follow]]
+q = "Did anyone think it was a waste of time?"
+why = "how you defend quality"
+
+[[follow]]
+q = "What else did you find on the way?"
+why = "depth"
+
+[[follow]]
+q = "How do you prevent this now?"
+why = "whether the bar went up"

@@ -1,0 +1,98 @@
+# The competencies: what is checked, what makes an answer strong, and how the same story grows with the level.
+# Levels after the Tech Interview Handbook rubric: the scope of the story says the level, not its form.
+
+[ownership]
+name = "Ownership"
+what = "You act as the owner of the result: you notice what is broken, take it on without being asked, and see it through."
+strong = ["You took it on before anybody asked", "You saw it to the end, or to a real owner", "You say what you gave up to make time", "The result has a number"]
+junior = "A task or a chore in your own area."
+senior = "A problem that crosses your team, where you pulled others in."
+staff = "A gap between teams that you turned into a lasting owner or process."
+
+[results]
+name = "Delivering results"
+what = "You deliver what matters, on time, and when time runs short you cut on purpose."
+strong = ["A clear goal and a date", "What you cut and why, decided early", "Who you told, and when", "The outcome in numbers"]
+junior = "Your own task, on time."
+senior = "A project of several people, with the scope agreed with stakeholders."
+staff = "A program of several teams, held to a business date."
+
+[conflict]
+name = "Conflict"
+what = "You disagree openly and with respect, understand the other side, settle it on facts, and keep the relationship."
+strong = ["The other side's view, told fairly", "A test, data or a document settled it", "How the relationship ended up", "What you would do differently"]
+junior = "A detail of the code, with one teammate."
+senior = "The direction of a project, with several people or a lead."
+staff = "A direction between two or more teams."
+
+[influence]
+name = "Influence without authority"
+what = "You move people you do not manage: with what they gain, evidence and trust, not pressure or escalation."
+strong = ["What the other side gains", "Evidence they could check", "You made it easy to say yes", "The decision changed, and it held"]
+junior = "A teammate or your manager."
+senior = "Another team, or several stakeholders."
+staff = "Several teams, or the direction of the organization."
+
+[ambiguity]
+name = "Ambiguity"
+what = "You make progress when the goal or the facts are unclear: you find what is fixed, decide, and keep being wrong cheap."
+strong = ["What was unclear, said concretely", "What you took as fixed", "A decision with a date, not waiting", "How you made a change of course cheap"]
+junior = "An unclear task."
+senior = "An unclear project with several stakeholders."
+staff = "An unclear problem across the organization, where you set the direction."
+
+[failure]
+name = "Failure"
+what = "You own a mistake, know its cause, and changed something so it does not happen again."
+strong = ["A real failure with a real cost", "You own it, nobody is blamed", "What you did right away", "What changed for good"]
+junior = "Your own bug or missed task."
+senior = "A failure of a project you led."
+staff = "A failed bet or direction, and what the organization learned."
+
+[growth]
+name = "Growth"
+what = "You learn on purpose: you look for criticism, take it without defending yourself, and can show what changed."
+strong = ["Specific feedback, not general", "You listened before you explained", "A change somebody else could see", "You checked again later"]
+junior = "Feedback on your code or your habits."
+senior = "Feedback on how you lead or work with others."
+staff = "Feedback on how you shape a group or an organization."
+
+[customer]
+name = "The customer"
+what = "You start from the user's real problem, check it with them, and let it steer the work."
+strong = ["Who the user was, concretely", "How you found the real need", "What you gave up for them", "A change in the user's numbers"]
+junior = "One user's problem in your feature."
+senior = "A group of users, where you changed what the team built."
+staff = "What a product offers, changed by what you learned about its users."
+
+[standards]
+name = "High standards"
+what = "You keep the bar high: you dig to the cause, do not ship what is not good enough, and raise the bar for others."
+strong = ["A symptom that others put up with", "How you dug: data, logs, experiments", "You fixed the cause, not the symptom", "The bar is higher for everybody now"]
+junior = "A bug or a flaky test you got to the bottom of."
+senior = "A quality bar for your team's code or process."
+staff = "A standard that several teams follow now."
+
+[simplify]
+name = "Simplifying"
+what = "You make things simpler and cheaper: you remove before you add, and invent when the usual way does not fit."
+strong = ["What was too complex, in numbers", "What you removed", "Time or money saved", "Others use it now"]
+junior = "A script or a tool for you and your team."
+senior = "A system or process your team uses every day."
+staff = "A platform or a way of working for several teams."
+
+[people]
+name = "Growing people"
+what = "You make others better: you teach, help someone who struggles, and say hard things kindly."
+strong = ["The person's real difficulty", "What you did, step by step", "How you knew it worked", "What it cost you, and why it was worth it"]
+junior = "You helped a new teammate or an intern."
+senior = "You mentored several people and shaped how the team learns."
+staff = "You grew leaders, shaped hiring or career paths."
+
+[tradeoffs]
+name = "Trade-offs"
+what = "You choose between good options by cost and benefit, decide, and say openly what you gave up."
+strong = ["The options, side by side", "How you weighed them: numbers, risk", "What you gave up, said openly", "Whether it was right, looking back"]
+junior = "A choice inside your own task."
+senior = "A choice for a project with a business effect."
+staff = "A choice for several teams, or a long-term bet."

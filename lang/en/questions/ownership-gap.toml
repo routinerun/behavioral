@@ -1,0 +1,31 @@
+# The words of one question. The example answer is told by Mira, a backend engineer we made up; any likeness is chance.
+title = "A problem nobody owned"
+ask = "Do you fix what is broken around you without waiting to be told, and do you finish what you pick up?"
+number = "8 → 0"
+
+[star]
+s = "Our nightly data export failed about twice a week, and each time a different engineer restarted it by hand."
+t = "It belonged to no team, and I decided to own it until it either worked or had a real owner."
+a = "I read three months of logs, found that the job ran out of memory on large days, split it into batches and wrote a one-page runbook."
+r = "Failures went from 8 a month to 0 over the next quarter, and the data team agreed to take the job over with the runbook."
+l = "When a chore keeps coming back, I now ask who owns it before I fix it a second time."
+
+[weak]
+text = "Everyone was annoyed, so we all kind of fixed it together over time."
+why = "“We all kind of” hides who did what: there is no owner in this sentence, and ownership is what is asked."
+
+[[follow]]
+q = "Why you, and not somebody else?"
+why = "what drives you"
+
+[[follow]]
+q = "What did you stop doing to make time for it?"
+why = "how you set priorities"
+
+[[follow]]
+q = "How did you hand it over?"
+why = "whether you finish what you start"
+
+[[follow]]
+q = "What if no team had agreed to take it?"
+why = "ownership for the long run"

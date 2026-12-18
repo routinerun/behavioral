@@ -1,0 +1,5 @@
+# Facts of one question, no words. Its words: lang/<language>/questions/conflict-peer.toml.
+# text = the question as asked, in English; {c:words} give the competency away, {x:words} look like another one.
+comp = "conflict"
+flag = "villain"
+text = "Tell me about a time you {c:disagreed} with a teammate on a {x:technical approach}. How did you {c:work it out}?"

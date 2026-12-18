@@ -1,0 +1,5 @@
+# Facts of one question, no words. Its words: lang/<language>/questions/influence-team.toml.
+# text = the question as asked, in English; {c:words} give the competency away, {x:words} look like another one.
+comp = "influence"
+flag = "pressure"
+text = "Tell me about a time you needed {x:another team} to {c:change their plans} for you, but you had {c:no authority} over them."

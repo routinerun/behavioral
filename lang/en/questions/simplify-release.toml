@@ -1,0 +1,31 @@
+# The words of one question. The example answer is told by Mira, a backend engineer we made up; any likeness is chance.
+title = "Making something simpler"
+ask = "Do you remove what is not needed before adding more, and does it save people time?"
+number = "4 hours → 15 minutes"
+
+[star]
+s = "Releasing our backend took 14 manual steps from a wiki page, and a release took half a day."
+t = "I wanted a release to be one command, and I took it on."
+a = "I asked who needed each step, removed 5 that nobody did, scripted the rest and moved the script into the pipeline."
+r = "A release went from 4 hours to 15 minutes, and we went from releasing once a week to every day."
+l = "Before automating a step, I ask whether it should exist at all."
+
+[weak]
+text = "I built a new release dashboard with lots of options."
+why = "Adding a tool is not simplifying: it can make the process heavier."
+
+[[follow]]
+q = "Why had nobody done it before?"
+why = "what you saw that others did not"
+
+[[follow]]
+q = "How did you find the steps nobody needed?"
+why = "how you question the process"
+
+[[follow]]
+q = "What broke on the way?"
+why = "honesty about risk"
+
+[[follow]]
+q = "How do you keep it simple now?"
+why = "whether it lasts"

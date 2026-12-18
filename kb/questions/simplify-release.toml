@@ -1,0 +1,5 @@
+# Facts of one question, no words. Its words: lang/<language>/questions/simplify-release.toml.
+# text = the question as asked, in English; {c:words} give the competency away, {x:words} look like another one.
+comp = "simplify"
+flag = "surface"
+text = "Tell me about a time you {c:made something simpler}: a system, a process or a tool that {x:people used every day}. {c:What did you remove}?"

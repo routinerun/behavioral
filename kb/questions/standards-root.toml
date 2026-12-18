@@ -1,0 +1,5 @@
+# Facts of one question, no words. Its words: lang/<language>/questions/standards-root.toml.
+# text = the question as asked, in English; {c:words} give the competency away, {x:words} look like another one.
+comp = "standards"
+flag = "surface"
+text = "Tell me about a time you {x:fixed a bug} and {c:kept digging} until you found the {c:root cause}."

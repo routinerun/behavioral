@@ -1,0 +1,31 @@
+# The words of one question. The example answer is told by Mira, a backend engineer we made up; any likeness is chance.
+title = "Losing an argument and still making it work"
+ask = "Do you push back with reasons, and once the decision is made, commit to it fully, without sulking?"
+number = "5 weeks"
+
+[star]
+s = "My manager decided to move our service to a new message queue, and I thought it was too early and too risky."
+t = "I had to say so clearly, and then make the migration work whatever was decided."
+a = "I wrote down my concerns with two ways it could fail, we went through them in one meeting, he kept his decision, and I asked to lead the part I feared most and added a way back to the old queue."
+r = "We migrated in 5 weeks, the way back was used once on a bad day, and no messages were lost."
+l = "Disagree once, clearly and in writing, then make the decision succeed."
+
+[weak]
+text = "I did what he said, but I made sure everyone knew it was his idea."
+why = "Sulking, not commitment: it costs the team trust."
+
+[[follow]]
+q = "What exactly did you say to him?"
+why = "how you push back"
+
+[[follow]]
+q = "What if the move had failed?"
+why = "whether you would say “I told you so”"
+
+[[follow]]
+q = "Would you disagree again?"
+why = "conviction"
+
+[[follow]]
+q = "How do you know when to stop pushing?"
+why = "judgment"

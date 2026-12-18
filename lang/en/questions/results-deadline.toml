@@ -1,0 +1,31 @@
+# The words of one question. The example answer is told by Mira, a backend engineer we made up; any likeness is chance.
+title = "A deadline that could not move"
+ask = "Do you deliver what matters on time, cutting scope on purpose rather than quality by accident?"
+number = "6"
+
+[star]
+s = "We were launching card payments for a partner, and the date was in the contract: 6 weeks away."
+t = "In week 3 I saw that our plan needed 9 weeks, and I was leading the backend."
+a = "I listed every feature against the partner's must-haves, proposed to move refunds and reports to a second release, and got the product manager and the partner to agree in one call."
+r = "We launched on the contract date with no payment errors in the first month, and refunds followed 3 weeks later."
+l = "I now check the plan against the date in week 1, not in week 3."
+
+[weak]
+text = "We worked very hard, lots of weekends, and somehow we made it."
+why = "Heroics instead of a decision: the interviewer hears luck and burnout, not control over the result."
+
+[[follow]]
+q = "Why those features and not others?"
+why = "how you judge what matters"
+
+[[follow]]
+q = "How did you tell the partner?"
+why = "how you deliver bad news"
+
+[[follow]]
+q = "What if the partner had said no?"
+why = "your plan B"
+
+[[follow]]
+q = "What did moving refunds cost?"
+why = "whether you see the price of a trade-off"

@@ -1,0 +1,31 @@
+# The words of one question. The example answer is told by Mira, a backend engineer we made up; any likeness is chance.
+title = "What the user asked for and what they needed"
+ask = "Do you look past the request to the user's real problem, and check it with them?"
+number = "60%"
+
+[star]
+s = "Support asked us to add a button that exports all orders to a spreadsheet."
+t = "I owned the feature, and I wanted to know what people did with the export."
+a = "I called four of the restaurants that had asked for it, learned that they only needed to find yesterday's refunds, and built a refunds filter in a day instead of a two-week export."
+r = "Support tickets about refunds fell by 60% in a month, and nobody asked for the export again."
+l = "Before I build a feature, I ask the user to show me the last time they needed it."
+
+[weak]
+text = "The customer is always right, so we built exactly what they asked for."
+why = "Doing what you are told is not thinking about the customer: there is no question about the need."
+
+[[follow]]
+q = "Why not just build the export?"
+why = "how you weigh a request"
+
+[[follow]]
+q = "What if they had insisted on it?"
+why = "how you handle pushback from users"
+
+[[follow]]
+q = "How did you pick whom to call?"
+why = "how you find the right users"
+
+[[follow]]
+q = "What did support say?"
+why = "whether you closed the loop"

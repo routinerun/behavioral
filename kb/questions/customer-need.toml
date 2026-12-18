@@ -1,0 +1,5 @@
+# Facts of one question, no words. Its words: lang/<language>/questions/customer-need.toml.
+# text = the question as asked, in English; {c:words} give the competency away, {x:words} look like another one.
+comp = "customer"
+flag = "passive"
+text = "Tell me about a time a {c:user asked for one thing}, but you found out they {c:needed something else}."

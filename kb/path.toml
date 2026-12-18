@@ -1,0 +1,2 @@
+# The order of learning: from simple to complex, the competencies take turns. The last three look like one competency and ask another.
+order = ["ownership-gap", "conflict-peer", "results-deadline", "failure-own", "customer-need", "growth-feedback", "influence-team", "ambiguity-changing", "standards-root", "people-mentor", "simplify-release", "tradeoffs-debt", "conflict-manager", "failure-missed", "influence-manager"]

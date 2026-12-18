@@ -1,0 +1,31 @@
+# The words of one question. The example answer is told by Mira, a backend engineer we made up; any likeness is chance.
+title = "A commitment you missed"
+ask = "Do you warn early when you will miss, own it without excuses and change how you plan?"
+number = "2 days"
+
+[star]
+s = "I promised the mobile team a new API by the end of the month and found out two days before that it would be at least a week late."
+t = "Their release depended on it, so my miss would become theirs."
+a = "I told them the same day with a new date and what was ready, gave them a temporary endpoint with sample data so they could keep building, and finished in 6 days."
+r = "Their release moved by 2 days instead of a week, and I started breaking my estimates into pieces of 2 days at most."
+l = "Bad news told early is a plan; told late, it is a surprise."
+
+[weak]
+text = "The deadline was unrealistic from the start, so it was not really my fault."
+why = "An excuse instead of ownership: the question checks what you do when you miss."
+
+[[follow]]
+q = "When did you first see the risk?"
+why = "whether you could have warned earlier"
+
+[[follow]]
+q = "How did the mobile team take it?"
+why = "the relationship"
+
+[[follow]]
+q = "What do you do differently now?"
+why = "whether you learned"
+
+[[follow]]
+q = "Has it happened again?"
+why = "honesty"

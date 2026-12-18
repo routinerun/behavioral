@@ -1,0 +1,5 @@
+# Facts of one question, no words. Its words: lang/<language>/questions/ambiguity-changing.toml.
+# text = the question as asked, in English; {c:words} give the competency away, {x:words} look like another one.
+comp = "ambiguity"
+flag = "passive"
+text = "Tell me about a time you had to {x:ship something} while the {c:requirements kept changing} and {c:nobody could say what was final}."

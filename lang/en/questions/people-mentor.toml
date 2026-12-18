@@ -1,0 +1,31 @@
+# The words of one question. The example answer is told by Mira, a backend engineer we made up; any likeness is chance.
+title = "Helping a teammate grow"
+ask = "Do you make the people around you better, patiently, and can you tell that it worked?"
+number = "4 days"
+
+[star]
+s = "A new engineer on my team had been with us for two months and still had not finished a task without help."
+t = "I was asked to mentor him, and the team was starting to work around him."
+a = "I found out he was afraid of breaking production, so we set up a safe copy of the system, paired for an hour a day for two weeks, and then I gave him a small feature of his own and only reviewed it."
+r = "He shipped that feature in 4 days, and three months later he joined the on-call rotation."
+l = "Often the problem is fear, not skill, and safety fixes it faster than lessons."
+
+[weak]
+text = "I told him to read the documentation and to ask if he had questions."
+why = "No real help and no outcome: mentoring is what you did, not what you told."
+
+[[follow]]
+q = "How did you find out the real problem?"
+why = "whether you listen"
+
+[[follow]]
+q = "What did you do when he made a mistake?"
+why = "patience"
+
+[[follow]]
+q = "How did you balance it with your own work?"
+why = "priorities"
+
+[[follow]]
+q = "What if it had not worked?"
+why = "honesty about people"

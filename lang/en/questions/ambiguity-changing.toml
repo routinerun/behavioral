@@ -1,0 +1,31 @@
+# The words of one question. The example answer is told by Mira, a backend engineer we made up; any likeness is chance.
+title = "Requirements that kept changing"
+ask = "Can you make progress when things are unclear: find what is fixed, decide, and keep a change of mind cheap?"
+number = "1 hour"
+
+[star]
+s = "We were building delivery time estimates, and the business changed what “on time” meant three times in two weeks."
+t = "I had to keep the work moving without knowing the final definition."
+a = "I wrote down what would not change, built the estimate so that the definition was one setting, and agreed a date with the product manager to freeze it."
+r = "We shipped on the planned date, the definition changed once more after launch, and the change took 1 hour instead of a rewrite."
+l = "When things are unclear, I look for the part that is certain and make the rest cheap to change."
+
+[weak]
+text = "I waited until the product team made up their mind."
+why = "Waiting is the opposite of what is checked: the question is how you move without full clarity."
+
+[[follow]]
+q = "How did you decide what was fixed?"
+why = "your judgment"
+
+[[follow]]
+q = "What did you do when you guessed wrong?"
+why = "how you correct course"
+
+[[follow]]
+q = "Who did you keep informed?"
+why = "communication"
+
+[[follow]]
+q = "When do you stop asking and decide?"
+why = "bias for action"

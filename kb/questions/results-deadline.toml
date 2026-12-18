@@ -1,0 +1,5 @@
+# Facts of one question, no words. Its words: lang/<language>/questions/results-deadline.toml.
+# text = the question as asked, in English; {c:words} give the competency away, {x:words} look like another one.
+comp = "results"
+flag = "heroics"
+text = "Describe a project where the {c:deadline could not move} and you {x:had to cut scope} to {c:deliver on time}."

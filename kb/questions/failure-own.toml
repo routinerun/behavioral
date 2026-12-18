@@ -1,0 +1,5 @@
+# Facts of one question, no words. Its words: lang/<language>/questions/failure-own.toml.
+# text = the question as asked, in English; {c:words} give the competency away, {x:words} look like another one.
+comp = "failure"
+flag = "blame"
+text = "Tell me about a time you {c:failed}. What {c:went wrong}, and what did you {c:learn}?"

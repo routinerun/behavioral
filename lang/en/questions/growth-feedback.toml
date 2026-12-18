@@ -1,0 +1,31 @@
+# The words of one question. The example answer is told by Mira, a backend engineer we made up; any likeness is chance.
+title = "The hardest feedback"
+ask = "Can you hear criticism without defending yourself, and point to something you changed?"
+number = "2"
+
+[star]
+s = "In my first review as a tech lead, my manager said that I took all the hard tasks myself and the team learned nothing."
+t = "It stung, because I thought I was helping, and I had to decide what to do with it."
+a = "I asked two teammates for examples, started pairing on the hard tasks instead of taking them, and asked my manager for the same feedback again three months later."
+r = "By the next review 2 engineers had led features on their own, and my manager called it the biggest change of my year."
+l = "I now ask for feedback early and in one question: what should I stop doing?"
+
+[weak]
+text = "My biggest weakness is that I care too much about quality."
+why = "A fake weakness: the interviewer hears that you are dodging the question."
+
+[[follow]]
+q = "How did you feel when you heard it?"
+why = "self-awareness"
+
+[[follow]]
+q = "What part did you not agree with?"
+why = "whether you think for yourself"
+
+[[follow]]
+q = "How did you check that you improved?"
+why = "whether the change is real"
+
+[[follow]]
+q = "What feedback did you give back?"
+why = "whether you can give it too"

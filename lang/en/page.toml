@@ -1,0 +1,239 @@
+# The words of the page. The words of the shared engine (check, copy, sync) are in core/lang; any of them can be said here differently.
+
+[page]
+title = "Behavioral interviews, step by step | Routine Run"
+description = "15 behavioral interview questions, from ownership to influence without authority. Ten steps each, from the words that give the competency away to telling your own story aloud. Your stories stay in your browser."
+
+[nav]
+label = "Sections"
+learn = "Learn"
+check = "Check"
+stories = "My stories"
+comps = "Competencies"
+
+[foot]
+up = "All sections"
+lang = "Language"
+theme = "Light or dark"
+code = "The code is open on GitHub"
+method = "Built on the Routine Run method: one step at a time, what you know folds away, your head is for decisions."
+own = "Every question and example here is our own. The examples are told by Mira, a backend engineer we made up."
+
+[learn]
+intro = "Fifteen questions that behavioral interviews ask, from simple to tricky. Every question goes through the same ten steps: what it really asks, the words that give it away, the competency, your own story, its parts, what makes it strong, what sinks it, the level, the follow-ups, and telling it aloud. Mark what you know: it folds away and comes back as a question in 1, 3, 7, 16, 35 and 90 days."
+path = "The path"
+pathnote = "The competencies take turns. The last three questions look like one competency and ask another."
+go = "Go on learning"
+start = "Start learning"
+stories = "Write your stories first: {n} so far"
+passed = "passed"
+steps = "{n} of {all} steps"
+met = "Passed {n} of {all}"
+next = "Next step"
+nextq = "Next question"
+done = "Every step of this question is marked. It comes back in the check."
+
+[step.ask]
+name = "The real question"
+ask = "What does this question really check?"
+[step.markers]
+name = "Markers"
+ask = "Which words give the competency away?"
+[step.comp]
+name = "Competency"
+ask = "What competency is this?"
+[step.story]
+name = "Your story"
+ask = "Which of your stories answers it?"
+[step.star]
+name = "STAR+L"
+ask = "What goes into each part?"
+[step.strong]
+name = "Strong answer"
+ask = "What makes an answer strong here?"
+[step.flags]
+name = "Red flags"
+ask = "Which sentence sinks the answer?"
+[step.level]
+name = "Level"
+ask = "How does the same story grow with the level?"
+[step.follow]
+name = "Follow-ups"
+ask = "What will they ask next?"
+[step.aloud]
+name = "Aloud"
+ask = "Tell it in two minutes"
+
+[how]
+startitle = "How a story is built: STAR+L"
+star = "Situation and Task set the scene in two or three sentences, no more than a quarter of the answer. Action is the longest part and is told with “I”: what you decided and did, step by step. Result has a number: what changed, by how much, for whom. Lesson is one sentence: what you do differently now. Two minutes is about 250 words."
+flagstitle = "What sinks an answer"
+flags = "One sentence can undo a good story. These are the kinds interviewers notice:"
+
+[part]
+s = "Situation"
+t = "Task"
+a = "Action"
+r = "Result"
+l = "Lesson"
+
+[flag.we]
+name = "“We” instead of “I”"
+what = "It hides what you did yourself."
+[flag.blame]
+name = "Blame or an excuse"
+what = "It moves the failure away from you."
+[flag.villain]
+name = "A villain"
+what = "The other person looks stupid or bad, and you look like a poor colleague."
+[flag.heroics]
+name = "Heroics"
+what = "Long nights instead of a decision: it sounds like luck and burnout."
+[flag.fake]
+name = "A fake weakness"
+what = "A strength dressed as a weakness: it dodges the question."
+[flag.passive]
+name = "No action"
+what = "You waited, or told others to act: nothing of yours happened."
+[flag.pressure]
+name = "Pressure or escalation"
+what = "Authority or insistence instead of evidence and trust."
+[flag.surface]
+name = "A surface fix"
+what = "The symptom is hidden or something is added, and the cause stays."
+[flag.dogma]
+name = "A rule instead of a choice"
+what = "“Always” and “never” instead of weighing the cost."
+[flag.sulk]
+name = "Sulking"
+what = "You did it, but made sure everybody knew you were against it."
+
+[level]
+junior = "Junior"
+senior = "Senior"
+staff = "Staff"
+note = "The level is read from the scope of the story: how many people, teams and how much ambiguity. The same story told at a higher scope sounds a level higher."
+
+[company]
+amazon = "Amazon Leadership Principles"
+meta = "Meta, by public prep guides"
+google = "Google, by public prep guides"
+note = "Amazon publishes its principles; Meta and Google do not publish their rubrics, so those signals come from prep guides."
+[company.signal]
+conflict = "conflict"
+ambiguity = "ambiguity"
+results = "driving results"
+growth = "growing continuously"
+action = "bias to action"
+collaboration = "collaboration"
+humility = "intellectual humility"
+
+[own]
+question = "The question"
+tr = "In Russian"
+marked = "The words that give the competency away are marked."
+near = "Dashed: these words look like another competency. The rest of the question decides."
+example = "Mira's answer"
+weak = "The sentence that sinks it"
+flagkind = "What is wrong"
+follows = "They check"
+mynotes = "Your notes for the follow-ups"
+nostory = "No story of yours is chosen yet. Here is Mira's, to practise on."
+yours = "Your story: {title}"
+practice = "Practise now"
+practicestop = "Done"
+practicedone = "Two minutes. How did it go? Look at your notes: situation in two sentences, the action with “I”, a number, the lesson."
+use = "Use for this question"
+using = "✓ Used for this question"
+suggest = "Tagged with this competency"
+others = "Your other stories"
+nostories = "You have no stories yet. Write the first one: an answer is much stronger when it is yours."
+write = "Write a story"
+mira = "Mira used this story"
+questions = "Questions"
+
+[stories]
+title = "My stories"
+lead = "Eight to ten stories cover most interviews: one story answers several questions. Write each once, in short sentences, and the page brings it back to tell aloud."
+private = "Your stories stay in this browser. With sync on, they go to the server only sealed: the key is made from your code here, and the server cannot read them. Say who and what by their role, not by their name."
+matrix = "Which competencies your stories cover"
+none = "no story yet"
+many = "Tagged with {n} competencies: in one interview, use it for two at most."
+add = "Write a new story"
+edit = "Change"
+save = "Save the story"
+cancel = "Cancel"
+delete = "Delete"
+sure = "Really delete? Press again"
+saved = "Saved."
+deleted = "Deleted."
+restarted = "The numbers or the action changed: this story comes back from the first day."
+empty = "Give the story a short name first."
+usedin = "Used for:"
+known = "Mark “I know it” under a story, and it comes back in the check to be told aloud."
+hints = "What the page notices"
+clean = "Nothing to point at. Now tell it aloud."
+f_title = "A short name, as you would say it"
+f_titleph = "Friday rollback"
+f_when = "Role, kind of company, year"
+f_whenph = "Backend engineer, delivery start-up, 2024"
+f_scope = "How big"
+f_comps = "Competencies it shows"
+f_s = "Situation"
+f_sph = "Two sentences: where, when, what was going on."
+f_t = "Task"
+f_tph = "What was yours to do, and why it was hard."
+f_a = "Action"
+f_aph = "What you did, step by step, with “I”."
+f_r = "Result"
+f_rph = "What changed, by how much, for whom."
+f_l = "Lesson"
+f_lph = "What you do differently now."
+f_number = "The number of the result"
+f_numberph = "40%, 2 days, 8 → 0"
+f_notes = "Notes for the follow-ups"
+f_notesph = "What they will ask, and your short answers."
+[stories.scope]
+solo = "Me alone"
+team = "My team"
+teams = "Several teams"
+org = "The organization"
+
+[lint]
+lesson = "No lesson yet. One sentence: what you do differently now."
+setup = "Situation and task take {n}% of the words, up to {most}% is enough."
+action = "The action takes {n}% of the words. It should be the longest part, from {least}%."
+length = "{n} words. {least}–{most} fit into two minutes."
+[lint.what]
+email = "an email"
+phone = "a phone number"
+link = "a link"
+
+[ask]
+ask = "What does this question really check?"
+comp = "Which competency?"
+compface = "What does this competency mean?"
+compname = "Which competency is this?"
+amazon = "Which Amazon principle is closest?"
+strong = "What makes an answer about “{name}” strong?"
+level = "Which level does this scope sound like?"
+star = "Put Mira's answer in order. One sentence does not belong."
+starpart = "Which part of the story is this sentence?"
+flags = "Which sentence sinks the answer?"
+flagkind = "What is wrong with this sentence?"
+follow = "Which follow-up comes after this question?"
+example = "Which of Mira's stories answers this question?"
+mystory = "Which of your stories do you tell here?"
+storyface = "Tell this story"
+number = "The number in the result of “{title}”"
+aloud = "Tell “{title}” aloud"
+
+[aloud]
+s = "The situation in two sentences or less"
+a = "The action, with “I”"
+r = "A number in the result"
+l = "The lesson"
+
+[comps]
+title = "Competencies"
+lead = "Twelve things behavioral interviews check, what makes an answer strong for each, and how the same story grows from junior to staff."

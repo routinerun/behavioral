@@ -1,0 +1,31 @@
+# The words of one question. The example answer is told by Mira, a backend engineer we made up; any likeness is chance.
+title = "Tech debt or a feature"
+ask = "Do you weigh options by cost and benefit, decide, and say openly what you gave up?"
+number = "3 weeks"
+
+[star]
+s = "Our order service had become slow to change: every new field took a week, and sales wanted a loyalty feature within a month."
+t = "As the lead I had to choose between rewriting the order model first and building the feature on the old one."
+a = "I estimated both: the rewrite would take 3 weeks and save about a week on each of the next 6 planned features, so I proposed the feature first and the rewrite right after it, with a date."
+r = "Loyalty shipped in 4 weeks, the rewrite followed, and the next feature took 2 days instead of a week."
+l = "Tech debt wins an argument when it has a number and a date."
+
+[weak]
+text = "Tech debt always comes first, so I refused to build the feature."
+why = "A rule instead of a trade-off: no weighing and no view of the business."
+
+[[follow]]
+q = "Who disagreed with you?"
+why = "how you handle pushback"
+
+[[follow]]
+q = "How did you estimate the savings?"
+why = "whether the numbers are real"
+
+[[follow]]
+q = "What if sales had asked for another feature first?"
+why = "whether the plan holds"
+
+[[follow]]
+q = "Looking back, was it right?"
+why = "honest reflection"

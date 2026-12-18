@@ -1,0 +1,11 @@
+# What the page says about a story while the reader writes it: hints, never a grade (core/web/text.js).
+# The parts of a story: s = situation, t = task, a = action, r = result, l = lesson. The words of each key: lang/*/page.toml [lint].
+rules = [
+  { key = "number", has = "number", in = ["r"] },
+  { key = "lesson", has = "words", in = ["l"] },
+  { key = "setup", share = [0, 0.3], of = ["s", "t"] },
+  { key = "action", share = [0.35, 1], of = ["a"] },
+  { key = "we", we = 0.4 },
+  { key = "length", words = [80, 320] },
+  { key = "private", private = true },
+]
