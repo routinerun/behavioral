@@ -237,3 +237,47 @@ l = "The lesson"
 [comps]
 title = "Competencies"
 lead = "Twelve things behavioral interviews check, what makes an answer strong for each, and how the same story grows from junior to staff."
+
+[ai]
+open = "Write it with an AI"
+better = "Improve with an AI"
+title = "Write a story with an AI"
+improvetitle = "Improve this story with an AI"
+step1 = "Copy the request. It tells the AI how a strong story is built and what to give back."
+copy = "Copy the request"
+copied = "Copied. Paste it into a chat with any AI."
+nocopy = "Could not copy by itself. Select the text below and copy it."
+manual = "The request"
+step2 = "Paste it into ChatGPT, Claude or another AI and answer its questions. It asks one at a time and invents nothing."
+step3 = "Paste the AI's whole last answer here"
+pasteph = "The answer with the block in square brackets"
+take = "Add to my stories"
+nothing = "Found no story in this text. Paste the AI's whole last answer, with the block in square brackets."
+private = "The page sends nothing to the AI: you copy the request and paste the answer yourself. What you tell the AI goes to that AI's company, so say people and companies by their role."
+write = """You are helping me prepare for a behavioral interview. Help me write one story from my own work in the STAR+L shape: Situation, Task, Action, Result, Lesson.
+
+Ask me short questions, one at a time, until you know: where and when it happened, what was mine to do and why it was hard, what I did myself step by step, what changed and by how much, and what I do differently now. Do not invent facts or numbers. If something is missing, ask.
+
+A strong story: situation and task in two or three sentences, no more than a quarter of it. The action is the longest part and says "I", not "we". The result has a number. The lesson is one sentence. About 250 words in all, so it can be told in two minutes. No names of people or companies, only their role.
+
+When the story is ready, show it to me. Once I agree, give it back as one JSON block and nothing else in it:
+[{"title": "a short name", "when": "role, kind of company, year", "scope": "{scopes}", "comps": [], "s": "situation", "t": "task", "a": "action", "r": "result", "l": "lesson", "number": "the number of the result", "notes": "the follow-up questions an interviewer will likely ask, with my short answers"}]
+
+scope: solo = only me, team = my team, teams = several teams, org = the whole organization.
+comps: the competencies the story really shows, two or three at most, only from this list, by the word before the brackets: {comps}.
+Write the story in English."""
+improve = """You are helping me prepare for a behavioral interview. Here is a story from my own work in the STAR+L shape (Situation, Task, Action, Result, Lesson), as it is now:
+
+{story}
+
+Read it as an interviewer would. Then ask me short questions, one at a time, about what is missing or weak. Do not invent facts or numbers.
+
+A strong story: situation and task in two or three sentences, no more than a quarter of it. The action is the longest part and says "I", not "we". The result has a number. The lesson is one sentence. About 250 words in all, so it can be told in two minutes. No names of people or companies, only their role.
+
+When the story is better, show it to me. Once I agree, give it back as one JSON block in the same shape and nothing else in it, with the same "id".
+scope: {scopes} (solo = only me, team = my team, teams = several teams, org = the whole organization).
+comps: two or three at most, only from this list, by the word before the brackets: {comps}.
+Write the story in English."""
+[ai.added]
+one = "Added {n} story. Open it below and tell it aloud."
+other = "Added {n} stories. Open them below and tell them aloud."

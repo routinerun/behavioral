@@ -184,14 +184,57 @@ function storyCard(st) {
   return block(st.id, st.title, `${st.when ? `<p class="small soft">${esc(st.when)}${st.scope ? " · " + esc(txt("stories.scope." + st.scope)) : ""}</p>` : ""}
     ${st.comps?.length ? `<p class="chips">${st.comps.map((c) => `<span class="chip">${esc(cname(c))}</span>`).join("")}</p>` : ""}${many ? `<p class="small soft">${esc(txt("stories.many", { n: st.comps.length }))}</p>` : ""}
     ${notesOf(st)}${used.length ? `<p class="small soft">${esc(txt("stories.usedin"))} ${used.map((qid) => `<a href="#${qid}-story">${esc(title(qid))}</a>`).join(", ")}</p>` : ""}
-    <p class="tools"><button class="btn" data-s-edit="${st.id}">${esc(txt("stories.edit"))}</button><button class="btn" data-s-drop="${st.id}">${esc(E.sure === st.id ? txt("stories.sure") : txt("stories.delete"))}</button></p>`);
+    <p class="tools"><button class="btn" data-s-edit="${st.id}">${esc(txt("stories.edit"))}</button><button class="btn" data-ai-open="${st.id}">${esc(txt("ai.better"))}</button><button class="btn" data-s-drop="${st.id}">${esc(E.sure === st.id ? txt("stories.sure") : txt("stories.delete"))}</button></p>`);
 }
+/* ---------- writing a story together with an AI the reader picks: the page copies a prompt and reads the answer back; it sends nothing itself ---------- */
+const AI = { open: false, id: "", say: "", text: "" };          // the panel is open, the story being improved ("" = a new one), what was just said, the prompt shown when copying failed
+const KEYS = ["title", "when", "scope", "comps", ...PARTS, "number", "notes"];
+function aiPrompt(id) {
+  const st = storyOf(id), comps = COMPS.map((c) => `${c} (${cname(c)})`).join(", ");
+  const now = st ? JSON.stringify([Object.fromEntries([["id", st.id], ...KEYS.map((k) => [k, st[k] ?? (k === "comps" ? [] : "")])])], null, 1) : "";
+  return txt(st ? "ai.improve" : "ai.write", { comps, scopes: SCOPES.join("|"), story: now });
+}
+// The stories in an answer: the first block in square or curly brackets that reads as JSON. Anything else in the answer is ignored.
+function aiStories(text) {
+  const from = text.search(/[\[{]/), to = Math.max(text.lastIndexOf("]"), text.lastIndexOf("}"));
+  if (from < 0 || to < from) return [];
+  let got; try { got = JSON.parse(text.slice(from, to + 1)); } catch { return []; }
+  const str = (v) => (typeof v === "string" ? v.trim() : typeof v === "number" ? String(v) : "");
+  return (Array.isArray(got) ? got : [got]).filter((x) => x && typeof x === "object" && str(x.title)).map((x) => ({
+    id: str(x.id), title: str(x.title), when: str(x.when), scope: SCOPES.includes(x.scope) ? x.scope : "solo",
+    comps: (Array.isArray(x.comps) ? x.comps : []).filter((c) => COMPS.includes(c)),
+    ...Object.fromEntries([...PARTS, "number", "notes"].map((k) => [k, str(x[k])])),
+  }));
+}
+function aiTake(text) {
+  const got = aiStories(text);
+  if (!got.length) { AI.say = txt("ai.nothing"); return drawStories(); }
+  let fresh = 0;
+  for (const { id: given, ...v } of got) {
+    const same = storyOf(AI.id && got.length === 1 ? AI.id : given) ?? stories().find((x) => x.title === v.title);
+    const id = same?.id || newId();
+    if (!same) fresh++;
+    if (same && (same.number !== v.number || same.a !== v.a)) restartKnown([id, ...usedFor(id).map((qid) => `${qid}-aloud`)]);
+    vaultPut(id, v);
+  }
+  Object.assign(AI, { open: false, id: "", text: "", say: "" });
+  E.say = fresh ? txt("ai.added", { n: fresh }) : txt("stories.saved");
+  drawStories();
+}
+const aiPanel = () => `<div class="ai-panel" id="ai-panel"><h2>${esc(txt(AI.id ? "ai.improvetitle" : "ai.title"))}</h2>
+  <ol class="ai-steps"><li><p>${esc(txt("ai.step1"))}</p><p class="tools"><button class="btn main" data-ai-copy>${esc(txt("ai.copy"))}</button></p>
+    ${AI.text ? `<label class="field"><span>${esc(txt("ai.manual"))}</span><textarea rows="6" readonly id="ai-prompt">${esc(AI.text)}</textarea></label>` : ""}</li>
+  <li><p>${esc(txt("ai.step2"))}</p></li>
+  <li><label class="field"><span>${esc(txt("ai.step3"))}</span><textarea rows="6" id="ai-answer" placeholder="${esc(txt("ai.pasteph"))}"></textarea></label>
+    <p class="tools"><button class="btn main" data-ai-take>${esc(txt("ai.take"))}</button><button class="btn" data-ai-close>${esc(txt("stories.cancel"))}</button></p></li></ol>
+  ${AI.say ? `<div class="note" role="status"><p>${esc(AI.say)}</p></div>` : ""}<p class="small soft">${esc(txt("ai.private"))}</p></div>`;
+
 function drawStories() {
   const all = stories(), editing = E.id !== null, st = E.id ? storyOf(E.id) ?? {} : { scope: "solo" };
   const matrix = `<table class="matrix"><tbody>${COMPS.map((c) => { const has = all.filter((x) => x.comps?.includes(c)); return `<tr${has.length ? "" : ' class="gapline"'}><th scope="row">${esc(cname(c))}</th><td>${has.length ? has.map((x) => `<a href="#${x.id}">${esc(x.title)}</a>`).join(", ") : `<span class="soft">${esc(txt("stories.none"))}</span>`}</td></tr>`; }).join("")}</tbody></table>`;
   $("stories").innerHTML = `<h1>${esc(txt("stories.title"))}</h1><p class="lead">${esc(txt("stories.lead"))}</p><p class="small soft">${esc(txt("stories.private"))}</p>
     ${E.say ? `<div class="note" role="status"><p>${esc(E.say)}</p></div>` : ""}
-    ${editing ? storyForm(st) : `<p class="tools"><button class="btn main" data-s-new>${esc(txt("stories.add"))}</button></p>`}
+    ${editing ? storyForm(st) : AI.open ? aiPanel() : `<p class="tools"><button class="btn main" data-ai-open>${esc(txt("ai.open"))}</button><button class="btn" data-s-new>${esc(txt("stories.add"))}</button></p>`}
     ${all.length ? `<h2 class="gap">${esc(txt("stories.matrix"))}</h2>${matrix}<p class="small soft">${esc(txt("stories.known"))}</p><div class="shares gap">${all.map(storyCard).join("")}</div>` : ""}`;
 }
 function saveStory() {
@@ -206,6 +249,14 @@ function saveStory() {
 }
 $("stories").addEventListener("click", (e) => {
   const on = (name) => e.target.closest(`[data-${name}]`);
+  if (on("ai-copy")) {
+    const text = aiPrompt(AI.id);
+    return navigator.clipboard.writeText(text).then(() => { Object.assign(AI, { say: txt("ai.copied"), text: "" }); drawStories(); },
+      () => { Object.assign(AI, { say: txt("ai.nocopy"), text }); drawStories(); $("ai-prompt")?.select(); });
+  }
+  if (on("ai-take")) return aiTake($("ai-answer").value);
+  if (on("ai-open")) { Object.assign(AI, { open: true, id: on("ai-open").dataset.aiOpen || "", say: "", text: "" }); Object.assign(E, { id: null, say: "", sure: "" }); drawStories(); return $("ai-panel").scrollIntoView({ block: "start" }); }
+  if (on("ai-close")) { Object.assign(AI, { open: false, id: "", say: "", text: "" }); return drawStories(); }
   if (on("s-new")) Object.assign(E, { id: "", say: "", sure: "" });
   else if (on("s-edit")) Object.assign(E, { id: on("s-edit").dataset.sEdit, say: "", sure: "" });
   else if (on("s-cancel")) Object.assign(E, { id: null, say: "" });
