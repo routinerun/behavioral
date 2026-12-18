@@ -59,6 +59,11 @@ def problems():
                 out.append(f"{lang}/{qid}: a part of STAR+L is missing")
             if not (w.get("weak", {}).get("text") and w.get("weak", {}).get("why")):
                 out.append(f"{lang}/{qid}: the weak sentence or its why is missing")
+            for f in w.get("follow", []):
+                if bool(f.get("answer")) != bool(f.get("weakanswer")):
+                    out.append(f"{lang}/{qid}: a follow-up has a strong answer without a weak one, or the other way")
+                if f.get("answer") and "{k:" not in f["answer"]:
+                    out.append(f"{lang}/{qid}: a follow-up answer marks no key words")
             if len(w.get("follow", [])) != 4:
                 out.append(f"{lang}/{qid}: there should be 4 follow-ups")
             if not any(ch.isdigit() for ch in w.get("star", {}).get("r", "")):

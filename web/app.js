@@ -15,6 +15,10 @@ const title = (qid) => W()[qid].title;
 const num = (qid) => D.path.indexOf(qid) + 1;
 const listOf = (items) => `<ul class="plain">${items.map((x) => `<li>${x}</li>`).join("")}</ul>`;
 const para = (text) => `<p>${esc(text)}</p>`;
+// An answer with its words marked: {k:…} carries the answer, {m:…} adds weight. plain() drops the marks.
+const KEYMARK = /\{([km]):([^{}]+)\}/g;
+const keyed = (text) => esc(text).replace(KEYMARK, (_, k, w) => (k === "k" ? `<mark class="w">${w}</mark>` : `<span class="minor">${w}</span>`));
+const unkeyed = (text) => text.replace(KEYMARK, "$2");
 
 /* ---------- the reader's stories: records of their own (core/web/vault.js) ----------
    story-<id> = { title, when, scope, comps: [], s, t, a, r, l, number, notes }; fit = { <question>: <story id> } */
@@ -81,7 +85,11 @@ function ownBody(qid, step) {
   if (step === "story") return storyChoice(qid);
   if (step === "star") return `<h3>${esc(txt("own.example"))}</h3>${notesOf(w.star)}`;
   if (step === "flags") return `<h3>${esc(txt("own.weak"))}</h3><p class="weak">${esc(w.weak.text)}</p><p><b>${esc(txt("own.flagkind"))}:</b> ${esc(txt(`flag.${q.flag}.name`))}. ${esc(w.weak.why)}</p>`;
-  if (step === "follow") { const st = fitOf(qid); return listOf(w.follow.map((f) => `<b>${esc(f.q)}</b><br><span class="small soft">${esc(txt("own.follows"))}: ${esc(f.why)}</span>`)) + (st?.notes ? `<p class="small soft">${esc(txt("own.mynotes"))}:</p><p class="notes">${esc(st.notes)}</p>` : ""); }
+  if (step === "follow") {
+    const st = fitOf(qid), any = w.follow.some((f) => f.answer);
+    const one = (f) => `<b>${esc(f.q)}</b><br><span class="small soft">${esc(txt("own.follows"))}: ${esc(f.why)}</span>${f.answer ? `<p class="answer-good"><span class="small soft">${esc(txt("own.answer"))}</span><br>${keyed(f.answer)}</p>` : ""}${f.weakanswer ? `<p class="answer-weak"><span class="small soft">${esc(txt("own.weakanswer"))}</span><br>${esc(f.weakanswer)}</p>` : ""}`;
+    return (any ? `<p class="small soft legend"><mark class="w">${esc(txt("own.keymain"))}</mark> <span class="minor">${esc(txt("own.keyminor"))}</span></p>` : "") + `<ul class="plain follows">${w.follow.map((f) => `<li>${one(f)}</li>`).join("")}</ul>` + (st?.notes ? `<p class="small soft">${esc(txt("own.mynotes"))}:</p><p class="notes">${esc(st.notes)}</p>` : "");
+  }
   if (step === "aloud") {
     const st = fitOf(qid) ?? example(qid), on = P.qid === qid && P.timer;
     return `${st.mira ? `<p class="small soft">${esc(txt("own.nostory"))}</p>` : `<p><b>${esc(txt("own.yours", { title: st.title }))}</b></p>`}
@@ -328,7 +336,14 @@ function ownQuestion(qid, step, seed) {
   }
   if (step === "star") { const right = PARTS.map((k) => w.star[k]); return { lead: `“${text}”`, steps: [{ kind: "order", title: txt("ask.star"), right, options: mixUp([...right, w.weak.text], seed) }] }; }
   if (step === "flags") return { lead: `“${text}”`, steps: [{ kind: "pick", title: txt("ask.flags"), right: "weak", why: w.weak.why, options: mixUp([{ v: "weak", label: w.weak.text, long: true }, ...mixUp(PARTS, seed).slice(0, 3).map((k) => ({ v: k, label: w.star[k], long: true }))], seed + "f") }] };
-  if (step === "follow") { const i = daily([0, 1, 2, 3], qid); return { text, steps: [textPick(txt("ask.follow"), qid, D.path, (x) => W()[x].follow[i].q, seed)] }; }
+  if (step === "follow") {
+    const i = daily([0, 1, 2, 3], qid), f = w.follow[i], other = w.follow[(i + 1) % w.follow.length];
+    const steps = [textPick(txt("ask.follow"), qid, D.path, (x) => W()[x].follow[i].q, seed)];
+    // Then the answer to it: the strong one, the weak one, and a strong one to another follow-up.
+    if (f.answer && f.weakanswer) steps.push({ kind: "pick", title: txt("ask.followanswer", { q: f.q }), right: "good", why: unkeyed(f.answer),
+      options: mixUp([{ v: "good", label: unkeyed(f.answer), long: true }, { v: "weak", label: f.weakanswer, long: true }, ...(other.answer ? [{ v: "other", label: unkeyed(other.answer), long: true }] : [])], seed + "a") });
+    return { text, steps };
+  }
   return { text, steps: tell(fitOf(qid) ?? example(qid)) };
 }
 

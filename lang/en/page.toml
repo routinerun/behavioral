@@ -129,6 +129,10 @@ collaboration = "collaboration"
 humility = "intellectual humility"
 
 [own]
+answer = "A strong answer"
+weakanswer = "A weak one"
+keymain = "carries the answer"
+keyminor = "adds weight"
 question = "The question"
 tr = "In Russian"
 marked = "The words that give the competency away are marked."
@@ -210,6 +214,7 @@ phone = "a phone number"
 link = "a link"
 
 [ask]
+followanswer = "“{q}” Which answer is strongest?"
 ask = "What does this question really check?"
 comp = "Which competency?"
 compface = "What does this competency mean?"
