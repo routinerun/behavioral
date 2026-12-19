@@ -17,23 +17,23 @@ why = "“We all kind of” hides who did what: there is no owner in this senten
 [[follow]]
 q = "Why you, and not somebody else?"
 why = "what drives you"
-answer = "I was the one {k:paged most often} by the failure, so I {k:knew what it cost}: about {m:two hours a week} of other people's time. Nobody was assigned, and {k:if I waited, nobody would be}."
+answer = "I was the one paged most often by the failure, so I *knew what it cost*: about **two hours a week** of other people's time. Nobody was assigned, and *if I waited, nobody would be*."
 weakanswer = "Honestly, it was just annoying, and I had some spare time that week."
 
 [[follow]]
 q = "What did you stop doing to make time for it?"
 why = "how you set priorities"
-answer = "I {k:asked my lead to move} one {m:low-priority refactoring} by two weeks and {k:said why}: the failures cost more than the delay. I {k:did not take it out of my evenings}."
+answer = "I *asked my lead to move* one low-priority refactoring by two weeks and *said why*: **the failures cost more than the delay**. I did not take it out of my evenings."
 weakanswer = "Nothing really, I just stayed late a few nights until it was done."
 
 [[follow]]
 q = "How did you hand it over?"
 why = "whether you finish what you start"
-answer = "I wrote a {k:one-page runbook}, {k:ran the job together} with the data team for {m:two weeks} and {k:moved the alert} to their on-call. {m:A month later I checked in}."
+answer = "I wrote a *one-page runbook*, *ran the job together* with the data team for two weeks and **moved the alert to their on-call**. A month later I checked in."
 weakanswer = "I sent them a link to the code and told them it was theirs now."
 
 [[follow]]
 q = "What if no team had agreed to take it?"
 why = "ownership for the long run"
-answer = "I would {k:keep it myself} and {k:make it cheap to own}: the alert, the runbook, a {m:monthly look}. And I would {k:bring it to my manager as a cost}, so it got a real owner {m:at planning}."
+answer = "I would *keep it myself* and make it cheap to own: the alert, the runbook, a monthly look. And I would **bring it to my manager as a cost**, so it got a real owner *at planning*."
 weakanswer = "Then it would not really be my problem any more. I had already done more than my part."

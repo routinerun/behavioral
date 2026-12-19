@@ -15,10 +15,10 @@ const title = (qid) => W()[qid].title;
 const num = (qid) => D.path.indexOf(qid) + 1;
 const listOf = (items) => `<ul class="plain">${items.map((x) => `<li>${x}</li>`).join("")}</ul>`;
 const para = (text) => `<p>${esc(text)}</p>`;
-// An answer with its words marked: {k:…} carries the answer, {m:…} adds weight. plain() drops the marks.
-const KEYMARK = /\{([km]):([^{}]+)\}/g;
-const keyed = (text) => esc(text).replace(KEYMARK, (_, k, w) => (k === "k" ? `<mark class="w">${w}</mark>` : `<span class="minor">${w}</span>`));
-const unkeyed = (text) => text.replace(KEYMARK, "$2");
+// Key words, the rule of every section: **strong** carries the answer, *light* adds weight. The engine's say() and plain() draw and drop them;
+// until this section's engine has them (core/web/marks.js), the same marks are drawn here.
+const keyed = (t) => (typeof say === "function" ? say(t) : esc(t).replace(/\*\*([^*]+)\*\*/g, '<u class="k1">$1</u>').replace(/\*([^*]+)\*/g, '<u class="k2">$1</u>'));
+const unkeyed = (t) => (typeof plain === "function" ? plain(t) : t.replace(/\*\*([^*]+)\*\*/g, "$1").replace(/\*([^*]+)\*/g, "$1"));
 
 /* ---------- the reader's stories: records of their own (core/web/vault.js) ----------
    story-<id> = { title, when, scope, comps: [], s, t, a, r, l, number, notes }; fit = { <question>: <story id> } */
@@ -87,8 +87,11 @@ function ownBody(qid, step) {
   if (step === "flags") return `<h3>${esc(txt("own.weak"))}</h3><p class="weak">${esc(w.weak.text)}</p><p><b>${esc(txt("own.flagkind"))}:</b> ${esc(txt(`flag.${q.flag}.name`))}. ${esc(w.weak.why)}</p>`;
   if (step === "follow") {
     const st = fitOf(qid), any = w.follow.some((f) => f.answer);
-    const one = (f) => `<b>${esc(f.q)}</b><br><span class="small soft">${esc(txt("own.follows"))}: ${esc(f.why)}</span>${f.answer ? `<p class="answer-good"><span class="small soft">${esc(txt("own.answer"))}</span><br>${keyed(f.answer)}</p>` : ""}${f.weakanswer ? `<p class="answer-weak"><span class="small soft">${esc(txt("own.weakanswer"))}</span><br>${esc(f.weakanswer)}</p>` : ""}`;
-    return (any ? `<p class="small soft legend"><mark class="w">${esc(txt("own.keymain"))}</mark> <span class="minor">${esc(txt("own.keyminor"))}</span></p>` : "") + `<ul class="plain follows">${w.follow.map((f) => `<li>${one(f)}</li>`).join("")}</ul>` + (st?.notes ? `<p class="small soft">${esc(txt("own.mynotes"))}:</p><p class="notes">${esc(st.notes)}</p>` : "");
+    const answers = (f) => `<p class="answer-good"><span class="small soft">${esc(txt("own.answer"))}</span><br>${keyed(f.answer)}</p><p class="answer-weak"><span class="small soft">${esc(txt("own.weakanswer"))}</span><br>${esc(f.weakanswer)}</p>`;
+    // Asked first: which answer is stronger. The strong one, with its key words, after a pick.
+    const pick = (f, i) => ({ right: "good", options: mixUp([{ v: "good", label: unkeyed(f.answer) }, { v: "weak", label: f.weakanswer }], qid + i) });
+    const one = (f, i) => `<b>${esc(f.q)}</b><br><span class="small soft">${esc(txt("own.follows"))}: ${esc(f.why)}</span>${!f.answer ? "" : typeof tryFirst === "function" ? `<p class="small">${esc(txt("own.whichstrong"))}</p>${tryFirst(`${qid}-f${i}`, pick(f, i), answers(f))}` : answers(f)}`;
+    return (any ? `<p class="small soft legend"><u class="k1">${esc(txt("own.keymain"))}</u> <u class="k2">${esc(txt("own.keyminor"))}</u></p>` : "") + `<ul class="plain follows">${w.follow.map((f, i) => `<li>${one(f, i)}</li>`).join("")}</ul>` + (st?.notes ? `<p class="small soft">${esc(txt("own.mynotes"))}:</p><p class="notes">${esc(st.notes)}</p>` : "");
   }
   if (step === "aloud") {
     const st = fitOf(qid) ?? example(qid), on = P.qid === qid && P.timer;

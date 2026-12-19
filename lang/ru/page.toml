@@ -129,6 +129,7 @@ collaboration = "сотрудничество"
 humility = "интеллектуальная скромность"
 
 [own]
+whichstrong = "Какой ответ сильнее?"
 answer = "Сильный ответ"
 weakanswer = "Слабый"
 keymain = "держит ответ"

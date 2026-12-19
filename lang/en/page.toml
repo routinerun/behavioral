@@ -129,6 +129,7 @@ collaboration = "collaboration"
 humility = "intellectual humility"
 
 [own]
+whichstrong = "Which answer is stronger?"
 answer = "A strong answer"
 weakanswer = "A weak one"
 keymain = "carries the answer"

@@ -6,6 +6,10 @@ import sys
 
 from . import kb
 from learncore import check_words
+try:
+    from learncore import marks as MARKS          # the shared rule for key words, in the engine from 2026-12
+except ImportError:
+    MARKS = None
 
 STAR = "starl"
 
@@ -62,8 +66,10 @@ def problems():
             for f in w.get("follow", []):
                 if bool(f.get("answer")) != bool(f.get("weakanswer")):
                     out.append(f"{lang}/{qid}: a follow-up has a strong answer without a weak one, or the other way")
-                if f.get("answer") and "{k:" not in f["answer"]:
-                    out.append(f"{lang}/{qid}: a follow-up answer marks no key words")
+                if f.get("answer") and "**" not in f["answer"]:
+                    out.append(f"{lang}/{qid}: a follow-up answer has no **strong** key word")
+                if MARKS:
+                    out += MARKS(f.get("answer", ""), f"{lang}/{qid}.follow", lambda kind, name: False)
             if len(w.get("follow", [])) != 4:
                 out.append(f"{lang}/{qid}: there should be 4 follow-ups")
             if not any(ch.isdigit() for ch in w.get("star", {}).get("r", "")):
