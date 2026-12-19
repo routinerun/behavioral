@@ -17,15 +17,23 @@ why = "A rule instead of a trade-off: no weighing and no view of the business."
 [[follow]]
 q = "Who disagreed with you?"
 why = "how you handle pushback"
+answer = "The head of sales wanted *loyalty with no rewrite at all*. I showed **six weeks saved by the rewrite** over the next features, and we agreed on the order, *with a date*."
+weakanswer = "Everyone, at first, but I knew I was right."
 
 [[follow]]
 q = "How did you estimate the savings?"
 why = "whether the numbers are real"
+answer = "I took *the last 6 features*, counted the days spent on the order model, and **one week each went on the same workaround**. The estimate was that times six."
+weakanswer = "I estimated it at about a month, from experience."
 
 [[follow]]
 q = "What if sales had asked for another feature first?"
 why = "whether the plan holds"
+answer = "Then I would *put both on the same scale*: what the feature earns, what the rewrite saves. **The order is a business choice**, and I would make the numbers easy to compare."
+weakanswer = "Then the rewrite would never happen. Sales always has something."
 
 [[follow]]
 q = "Looking back, was it right?"
 why = "honest reflection"
+answer = "Yes: **the next feature took 2 days instead of a week**. What I would change is *writing the date down earlier*, so the rewrite never looked *optional*."
+weakanswer = "Yes, I was right all along."

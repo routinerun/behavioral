@@ -17,15 +17,23 @@ why = "Heroics instead of a decision: the interviewer hears luck and burnout, no
 [[follow]]
 q = "Why those features and not others?"
 why = "how you judge what matters"
+answer = "I asked the partner what *their first customers do on day one*. Paying was a must, **refunds were rare in the first weeks**, and reports could come from a manual export *for a while*."
+weakanswer = "Those were the hardest ones to build, so they went to the second release."
 
 [[follow]]
 q = "How did you tell the partner?"
 why = "how you deliver bad news"
+answer = "On a call, *with the new plan already written*: what launches on the date, what comes 3 weeks later, and **what that means for their customers**. Then I asked what worries them."
+weakanswer = "I asked the product manager to tell them, it was more his area."
 
 [[follow]]
 q = "What if the partner had said no?"
 why = "your plan B"
+answer = "Then I would ask *what they would cut instead*, or add people to the riskiest part. And I would put **the real risk in writing**, so the date is not a guess."
+weakanswer = "Then we would have worked weekends until it was done."
 
 [[follow]]
 q = "What did moving refunds cost?"
 why = "whether you see the price of a trade-off"
+answer = "About *15 refunds by hand* in the first 3 weeks, done by support with a script I wrote. **Cheaper than missing a contract date**, and we told support in advance."
+weakanswer = "Nothing really, nobody needed refunds that early."

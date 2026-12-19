@@ -17,15 +17,23 @@ why = "An excuse instead of ownership: the question checks what you do when you 
 [[follow]]
 q = "When did you first see the risk?"
 why = "whether you could have warned earlier"
+answer = "Two days before, when *one piece took three days*, not one. **I had no checkpoint earlier**, and that is the real miss, *more than the week itself*."
+weakanswer = "Two days before. It was a surprise to everyone."
 
 [[follow]]
 q = "How did the mobile team take it?"
 why = "the relationship"
+answer = "Not happy, but *they had a plan the same day*. **The temporary endpoint let them keep building**, and their lead thanked me for *telling them early*."
+weakanswer = "They complained, but they always do."
 
 [[follow]]
 q = "What do you do differently now?"
 why = "whether you learned"
+answer = "I *break an estimate into pieces of 2 days at most* and say out loud **when a piece takes twice as long**. The person waiting hears it *the same day*."
+weakanswer = "I add a week to every estimate now."
 
 [[follow]]
 q = "Has it happened again?"
 why = "honesty"
+answer = "I missed by *a day* once since. **I said so four days ahead**, so nobody had to change plans, and *the pieces made it visible*."
+weakanswer = "No, never."

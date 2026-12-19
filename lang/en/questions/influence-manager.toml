@@ -17,15 +17,23 @@ why = "Pressure, not evidence: it wins once and costs trust."
 [[follow]]
 q = "What if the data had shown you were wrong?"
 why = "whether you follow the data"
+answer = "Then *hiring was right*, and I would have said so in the same meeting. **I tagged the tickets to find out**, not to win, and I *showed him the method* first."
+weakanswer = "I was fairly sure it would not, so I did not think about that."
 
 [[follow]]
 q = "How did you present it?"
 why = "how you communicate up"
+answer = "One page: *the 300 tickets*, the share about addresses, and **what fixing the form would save in support hours**. The fix plan came *after* the numbers."
+weakanswer = "I sent him a long document with all the data, so he could see everything."
 
 [[follow]]
 q = "What did he push back on?"
 why = "whether you heard him"
+answer = "That *300 tickets* might not be typical. So I **added the previous month, and the share held at 44%**, and we agreed to *check again* after the fix."
+weakanswer = "Nothing, the numbers were clear."
 
 [[follow]]
 q = "Did you hire later anyway?"
 why = "the whole outcome"
+answer = "*One person, three months later*, when tickets grew with new cities. **The fix bought time and a better reason** for that hire."
+weakanswer = "No, the fix solved everything."

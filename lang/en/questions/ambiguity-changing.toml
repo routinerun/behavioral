@@ -17,15 +17,23 @@ why = "Waiting is the opposite of what is checked: the question is how you move 
 [[follow]]
 q = "How did you decide what was fixed?"
 why = "your judgment"
+answer = "I asked *what every version so far had in common*: an order, a promised time, an actual time. **Only the rule comparing them kept changing**, so that became the setting."
+weakanswer = "I guessed. You cannot know in advance what will stay."
 
 [[follow]]
 q = "What did you do when you guessed wrong?"
 why = "how you correct course"
+answer = "Once I *built a rule nobody wanted*; it cost half a day. **The setting made a wrong guess cheap**, and I told the product manager *the same day*."
+weakanswer = "I just kept going, there was no time to look back."
 
 [[follow]]
 q = "Who did you keep informed?"
 why = "communication"
+answer = "The product manager *every two days* in a short note, and support, who would answer customers. **The freeze date was in every note**, so nobody was surprised."
+weakanswer = "Nobody really, I did not want to bother people until it was done."
 
 [[follow]]
 q = "When do you stop asking and decide?"
 why = "bias for action"
+answer = "When *the cost of waiting* is higher than the cost of a wrong guess. Here **the freeze date was that line**, and we agreed on it *in advance*."
+weakanswer = "When I get tired of asking."

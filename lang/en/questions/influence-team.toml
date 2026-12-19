@@ -17,15 +17,23 @@ why = "Escalation is authority, not influence: it is exactly what the question a
 [[follow]]
 q = "What did they object to?"
 why = "whether you heard them"
+answer = "That *a cache could serve old prices*. I proposed **a 30-second limit and a way to clear it**, and showed that prices change *a few times a day*, not a second."
+weakanswer = "That it was not their priority. Teams always say that."
 
 [[follow]]
 q = "What if they had said no?"
 why = "your next move without authority"
+answer = "Then I would put the cache *on our side*, in front of our calls, and **show them the drop in their load** a month later. Their roadmap stays theirs."
+weakanswer = "Then I would have escalated to their director."
 
 [[follow]]
 q = "Who got the credit?"
 why = "how you share success"
+answer = "*Their team*, in the release notes, because it is their service now. **I got what I needed**, a faster checkout, and they *own the code*."
+weakanswer = "Me, I wrote the first version, after all."
 
 [[follow]]
 q = "How do you work with that team now?"
 why = "whether trust grew"
+answer = "I bring them *the numbers first* when we need something now. **They asked us to review their next change** to the pricing API, *before it shipped*."
+weakanswer = "We do not have much to do with each other now."

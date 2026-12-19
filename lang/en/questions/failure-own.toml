@@ -17,15 +17,23 @@ why = "Blame moves the failure away from you, and the question is about what you
 [[follow]]
 q = "What would you do differently?"
 why = "whether you learned"
+answer = "I would *run it on a copy of production size* first and **not ship a risky change on a Friday**. The review was fine; my test data was too small to show the lock."
+weakanswer = "Honestly, the reviewer should have caught it. I would ask for a better reviewer."
 
 [[follow]]
 q = "How did you tell your manager?"
 why = "honesty under pressure"
+answer = "Within *ten minutes*, before the rollback was done: what broke, how many orders, what I was doing. **The report came the same evening**, with the fix I wanted to add."
+weakanswer = "I waited until Monday, when it was calmer, and explained it in our one-on-one."
 
 [[follow]]
 q = "How do you know the check works?"
 why = "whether the fix is real"
+answer = "It *fails the pipeline* with a clear message, and in the year since **it has stopped 5 migrations** like mine. We also test the check itself *on every change to it*."
+weakanswer = "We have not had an incident like that again, so it must be working."
 
 [[follow]]
 q = "What did it cost the business?"
 why = "whether you see the impact"
+answer = "About *1,400 orders* were late by up to 12 minutes, and support answered around 60 messages. **No orders were lost**, and we refunded the delivery fee *for the worst cases*."
+weakanswer = "Not much, it was only 12 minutes."

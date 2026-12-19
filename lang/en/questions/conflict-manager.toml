@@ -17,15 +17,23 @@ why = "Sulking, not commitment: it costs the team trust."
 [[follow]]
 q = "What exactly did you say to him?"
 why = "how you push back"
+answer = "That I think *it is too early*, with **two ways it could fail and what each would cost**. And that I would make it work *whatever he decided*."
+weakanswer = "That it was a bad idea and I would not be responsible if it broke."
 
 [[follow]]
 q = "What if the move had failed?"
 why = "whether you would say “I told you so”"
+answer = "We had *a way back* to the old queue, tested, and a rule for when to use it. **A failure would cost a day, not the data**, which was my whole worry."
+weakanswer = "Then at least everyone would know I had warned them."
 
 [[follow]]
 q = "Would you disagree again?"
 why = "conviction"
+answer = "Yes, *the same way*: once, in writing, with the risks. **He said the list helped him plan the migration**, so disagreeing was *useful, not a fight*."
+weakanswer = "No, it was not worth it. He decided anyway."
 
 [[follow]]
 q = "How do you know when to stop pushing?"
 why = "judgment"
+answer = "When *he has heard the risk* and decided anyway. **My job then is to make it work**, and to bring new facts only if *something new appears*."
+weakanswer = "When I see that he is getting annoyed."

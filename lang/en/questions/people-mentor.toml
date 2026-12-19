@@ -17,15 +17,23 @@ why = "No real help and no outcome: mentoring is what you did, not what you told
 [[follow]]
 q = "How did you find out the real problem?"
 why = "whether you listen"
+answer = "I asked him to *walk me through his last task* and noticed he never ran anything. **He said he was afraid of breaking production**, so the fix was safety, *not lessons*."
+weakanswer = "His manager told me he was slow, so I worked on speed."
 
 [[follow]]
 q = "What did you do when he made a mistake?"
 why = "patience"
+answer = "I asked him *what he would check next* instead of fixing it myself. **The mistakes stayed in the safe copy**, so they were cheap, and *we talked about them openly*."
+weakanswer = "I fixed it quickly so it would not slow the team down."
 
 [[follow]]
 q = "How did you balance it with your own work?"
 why = "priorities"
+answer = "*One hour a day*, at the same time, for two weeks, and I told my lead my own work would move by about **two days**. After that it was *only reviews*."
+weakanswer = "I did it in the evenings, so my work was not affected."
 
 [[follow]]
 q = "What if it had not worked?"
 why = "honesty about people"
+answer = "Then I would *ask him what he wants*, and talk with our manager about a role that fits. **I would say it early and kindly**, not let the team *work around him*."
+weakanswer = "Then it would be his problem. I gave it my best."

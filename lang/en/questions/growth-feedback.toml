@@ -17,15 +17,23 @@ why = "A fake weakness: the interviewer hears that you are dodging the question.
 [[follow]]
 q = "How did you feel when you heard it?"
 why = "self-awareness"
+answer = "Defensive for *about a day*. I wrote down what I wanted to answer, did not send it, and **the next morning I asked for examples** instead."
+weakanswer = "Honestly, it was unfair, and I told my manager so right away."
 
 [[follow]]
 q = "What part did you not agree with?"
 why = "whether you think for yourself"
+answer = "That the team *learned nothing*: two people had grown on my reviews. I said so with one example, and **kept the part that was true**, the hard tasks."
+weakanswer = "Most of it. I still think taking hard tasks is what a lead should do."
 
 [[follow]]
 q = "How did you check that you improved?"
 why = "whether the change is real"
+answer = "I asked my manager *the same question three months later*, and I counted: **two engineers had led features on their own**, where before *nobody had*."
+weakanswer = "I felt that the team was happier, so it must have worked."
 
 [[follow]]
 q = "What feedback did you give back?"
 why = "whether you can give it too"
+answer = "I asked him to *tell me earlier next time*, not at the review. **We set a short monthly check-in** for it, and I give him feedback there too."
+weakanswer = "None, he is the manager, it is not my place."

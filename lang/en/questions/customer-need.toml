@@ -17,15 +17,23 @@ why = "Doing what you are told is not thinking about the customer: there is no q
 [[follow]]
 q = "Why not just build the export?"
 why = "how you weigh a request"
+answer = "Because an export takes *two weeks* and nobody had said what they would do with it. **One call a day was cheaper** than building the wrong thing, and *the button could still come later*."
+weakanswer = "We had other priorities, and exports are boring to build."
 
 [[follow]]
 q = "What if they had insisted on it?"
 why = "how you handle pushback from users"
+answer = "Then I would build the *smallest export* that answers their real question and watch **whether they open it after the first week**. If they do, I was wrong and we grow it."
+weakanswer = "Then we would just build it. The customer is always right."
 
 [[follow]]
 q = "How did you pick whom to call?"
 why = "how you find the right users"
+answer = "The four who had *asked most recently*, two big and two small, so **the need was fresh in their memory**. I asked each one to *show me the last time* they needed it."
+weakanswer = "Whoever picked up the phone first."
 
 [[follow]]
 q = "What did support say?"
 why = "whether you closed the loop"
+answer = "They were glad, and **tickets about refunds fell by 60%** in a month. They also asked me to *join one support shift a month*, and I still do."
+weakanswer = "I do not know, we did not really talk to them after that."

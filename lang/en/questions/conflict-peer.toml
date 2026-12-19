@@ -17,15 +17,23 @@ why = "The other side becomes the villain, and the argument is settled by who wa
 [[follow]]
 q = "Who made the final call?"
 why = "how decisions get made"
+answer = "Nobody had to: we agreed beforehand that *the slowest query* decides, so when the numbers came in, **the test made the call**. My teammate and I just read the result together."
+weakanswer = "I did, in the end. Someone has to decide, and I was the one who wrote the page."
 
 [[follow]]
 q = "What if the test had come out even?"
 why = "what you do without a clear winner"
+answer = "Then I would pick the option that is *cheaper to undo*. A JSON field is **easier to move out of later** than a table is to merge back, and I would say that openly."
+weakanswer = "Then we would probably still be arguing about it."
 
 [[follow]]
 q = "How do you two work together now?"
 why = "whether the relationship survived"
+answer = "We start a disagreement with *the same one-page format* now. **He asked to use it** for his next design, and we review each other's pull requests *without the old tension*."
+weakanswer = "Fine, we just avoid working on the same things."
 
 [[follow]]
 q = "What did you learn from his side?"
 why = "whether you really listened"
+answer = "That *query patterns* matter more than a tidy schema. **He had looked at how the data is read**, and I had only looked at how it is stored. I check reads first now."
+weakanswer = "Not much. The test proved him right, but my way was cleaner."

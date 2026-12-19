@@ -17,15 +17,23 @@ why = "A retry hides the symptom: the question is about finding the cause."
 [[follow]]
 q = "How did you know when to stop digging?"
 why = "judgment about time"
+answer = "When I could *make it fail on purpose*: two tests, one folder. **A bug I can reproduce is a bug I have found**, and the fix took *ten minutes* after that."
+weakanswer = "When I ran out of the time I had for it."
 
 [[follow]]
 q = "Did anyone think it was a waste of time?"
 why = "how you defend quality"
+answer = "One teammate said *restarting was cheaper*. I showed him **3 hours a week of restarts** across the team, and said I would stop *after two days* if I found nothing."
+weakanswer = "Probably, but I did not ask anyone."
 
 [[follow]]
 q = "What else did you find on the way?"
 why = "depth"
+answer = "Two more tests that *wrote to the same place*, not yet failing. **I fixed them in the same change** and wrote it down, so the next person *knows the pattern*."
+weakanswer = "Nothing, I stayed focused on that one test."
 
 [[follow]]
 q = "How do you prevent this now?"
 why = "whether the bar went up"
+answer = "Each test now *gets its own folder* from the test framework, and **the pipeline fails a test that writes outside it**. A random failure gets *a ticket, not a restart*."
+weakanswer = "We are just more careful now."

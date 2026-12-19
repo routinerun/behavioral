@@ -17,15 +17,23 @@ why = "Adding a tool is not simplifying: it can make the process heavier."
 [[follow]]
 q = "Why had nobody done it before?"
 why = "what you saw that others did not"
+answer = "Each step had *a reason once*, and nobody owned the whole list. **Half a day a week looked normal** because *it had always been that way*."
+weakanswer = "Because nobody else cared enough, I guess."
 
 [[follow]]
 q = "How did you find the steps nobody needed?"
 why = "how you question the process"
+answer = "I asked *who would notice* if each step disappeared. For 5 steps **nobody could name a single person**, so I removed them and *watched two releases*."
+weakanswer = "I removed the ones that looked old."
 
 [[follow]]
 q = "What broke on the way?"
 why = "honesty about risk"
+answer = "The script once *skipped the database backup*, the one step that mattered. **The pipeline caught it in staging**, and I added a check that *the backup exists* before deploy."
+weakanswer = "Nothing, it went smoothly."
 
 [[follow]]
 q = "How do you keep it simple now?"
 why = "whether it lasts"
+answer = "A new step needs *a name of who needs it*, and every quarter **we read the release script together** and delete what *nobody claims*."
+weakanswer = "We try not to add too many steps."
